@@ -1,0 +1,2 @@
+body { background: #0a0a0f; }
+.app { min-height: 100vh; display: flex; flex-direction: column; overflow: hidden; }
